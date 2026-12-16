@@ -1,0 +1,13 @@
+# .gitignore - Tuyệt đối KHÔNG đẩy ảnh dữ liệu và file mô hình nặng lên GitHub
+env/
+venv/
+.venv/
+__pycache__/
+*.pyc
+.vs/
+.ipynb_checkpoints/
+data/images/
+data/styles.csv
+artifacts/*.npy
+artifacts/*.joblib
+artifacts/*.pkl
